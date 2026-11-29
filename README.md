@@ -36,8 +36,7 @@ The app is signed but not notarized, so the first launch is blocked. Either run
     xattr -dr com.apple.quarantine /Applications/Ledge.app
 
 or open System Settings → Privacy & Security and click **Open Anyway**. That
-clears the "downloaded from the internet" flag. Worth looking the command up
-rather than taking my word for it.
+clears the "downloaded from the internet" flag.
 
 Universal build, macOS 14 or later. Only tested on Apple silicon.
 
@@ -46,17 +45,15 @@ Universal build, macOS 14 or later. Only tested on Apple silicon.
 Asked for only when a feature needs them: Accessibility for the media keys and
 Caps Lock, audio capture for the live waveform, Automation for Spotify and
 Music, Bluetooth for device alerts, and your Downloads folder for the cover art
-inside local music files. Decline any of them and the rest still works.
+inside local music files.
 
-Microphone and camera activity needs no permission. Ledge only reads whether an
-app is recording, the same information that drives the system privacy dots, and
-never the audio or video itself.
+Microphone and camera activity needs no permission. Ledge reads whether an app
+is recording, the same information that drives the system privacy dots.
 
 ## Updates
 
-Ledge checks this repository when it opens and asks before downloading or
-installing anything. It verifies the published SHA-256 of the download before
-it replaces the app.
+Ledge checks this repository when it opens. It verifies the published SHA-256
+of the download before it replaces the app.
 
 ## Source
 
