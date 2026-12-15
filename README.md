@@ -29,16 +29,12 @@ Every activity can be turned off separately in Settings → Live Activities.
 
 ## Installing
 
-Download the DMG below, open it, drag Ledge to Applications.
+Download [Ledge.dmg](../../releases/latest/download/Ledge.dmg), open it and drag
+Ledge into Applications. The universal build requires macOS 14.6 or later
+and supports Apple silicon and Intel. Testing was on Apple silicon.
 
-The app is signed but not notarized, so the first launch is blocked. Either run
-
-    xattr -dr com.apple.quarantine /Applications/Ledge.app
-
-or open System Settings → Privacy & Security and click **Open Anyway**. That
-clears the "downloaded from the internet" flag.
-
-Universal build, macOS 14 or later. Only tested on Apple silicon.
+Ledge is ad-hoc signed and has not been notarized by Apple. macOS may
+block the first launch.
 
 ## Permissions
 
@@ -52,12 +48,13 @@ is recording, the same information that drives the system privacy dots.
 
 ## Updates
 
-Ledge checks this repository when it opens. It verifies the published SHA-256
-of the download before it replaces the app.
+For version 2.2.2, quit Ledge and install the DMG manually. The updater
+in 2.2.1 can reject a new build because its signature changes. If media
+keys stop responding, check Ledge’s Accessibility permission.
 
 ## Source
 
-The source is in a private repo. This one holds the builds.
+[Browse the Ledge source code](https://github.com/crevxo/ledge-source).
 
 ## Credits
 
