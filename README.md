@@ -33,8 +33,20 @@ Download [Ledge.dmg](../../releases/latest/download/Ledge.dmg), open it and drag
 Ledge into Applications. The universal build requires macOS 14.6 or later
 and supports Apple silicon and Intel. Testing was on Apple silicon.
 
-Ledge is ad-hoc signed and has not been notarized by Apple. macOS may
-block the first launch.
+### If Apple can’t verify Ledge
+
+Ledge hasn’t been notarized by Apple. Only continue if you trust the download
+and are confident it hasn’t been modified.
+
+1. Open **Ledge** from Applications, then dismiss the verification alert.
+2. Go to **System Settings → Privacy & Security** and scroll down to **Security**.
+3. Click **Open Anyway** beside Ledge and confirm.
+
+The button appears for about an hour after a blocked launch. If it’s missing,
+try opening Ledge again. On managed Macs, contact your administrator.
+
+**Stop if macOS says the app is damaged or will harm your Mac.**
+See [Apple’s guide to these warnings](https://support.apple.com/en-us/102445).
 
 ## Permissions
 
